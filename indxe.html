@@ -1,0 +1,700 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- ربط ملف CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- مكتبة الأيقونات -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+        rel="stylesheet">
+
+        
+
+        <link rel="icon" href="شعار صابرينا بيوتي للأزياء 1.png">
+
+    <title> جمالكِ ,أسلوبكِ | Chicora</title>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <div class="nav-header">
+
+          
+
+            <div class="nav-logo">
+                
+                <img src="شعار صابرينا بيوتي للأزياء 1.png" alt=" صابرينا بيوتي" >
+            </div>
+
+
+              
+
+            <div class="nav-menu-btn" id="menu-btn">
+                <i class="ri-menu-line"></i>
+            </div>
+
+        </div>
+
+        <ul class="nav-links" id="nav-links">
+            
+            <li><a href="#fashion">أزياء</a></li>
+            <li><a href="#favourite">المفضل</a></li>
+            <li><a href="#lifestyle">نمط الحياة</a></li>
+            <li> <a href="#products">المنتجات</a></li>
+            <li>  <a href="#contact">اتصل بنا</a></li>
+
+            <li><a href="#account" id="account-link">
+                <i class="ri-user-line"></i>
+                     الاشتراك</a>
+            </li>
+            
+        </ul>
+         <button class="cart-icon" id="cart-icon">
+               <i class="ri-shopping-cart-line"></i>
+                 <span id="cart-count">0</span>
+                   </button>
+
+    </nav>
+
+      <!--عربة التسوق-->
+    <div class="cart-overlay" id="cart-overlay">
+
+    <div class="cart-box">
+
+        <div class="cart-header">
+            <h2>عربة التسوق</h2>
+
+            <button id="close-cart">
+                <i class="ri-close-line"></i>
+            </button>
+        </div>
+
+        <div id="cart-items"></div>
+
+        <div class="cart-total">
+            <h3>المجموع:</h3>
+            <span id="cart-total">$0</span>
+        </div>
+
+        <button class="btn" id="clear-cart">
+           إفراغ عربة التسوق
+        </button>
+
+    </div>
+
+ </div>
+
+
+ <!-- قسم الحساب -->
+
+ <div class="account-overlay" id="account">
+
+    <div class="account-box">
+
+        <button class="account-close" id="account-close">
+            <i class="ri-close-line"></i>
+        </button>
+
+        <h2 id="account-title">مرحبًا بعودتك!</h2>
+
+        <p id="account-description">
+           سجّل الدخول إلى حسابك في صابرينا بيوتي.
+        </p>
+
+        <!-- نموذج تسجيل الدخول -->
+
+        <form id="login-form">
+
+            <input
+                type="email"
+                id="login-email"
+                placeholder="عنوان البريد الإلكتروني"
+                required>
+
+            <input
+                type="password"
+                id="login-password"
+                placeholder="كلمة المرور"
+                required>
+
+            <button type="submit" class="btn">
+                تسجيل الدخول
+            </button>
+
+        </form>
+
+        <!-- نموذج التسجيل-->
+
+        <form id="register-form" hidden>
+
+            <input
+                type="text"
+                id="register-name"
+                placeholder="الاسم الكامل"
+                required
+                minlength="3">
+
+            <input
+                type="email"
+                id="register-email"
+                placeholder="عنوان البريد الإلكتروني"
+                required>
+
+            <input
+                type="password"
+                id="register-password"
+                placeholder="كلمة المرور (6 رموز على الأقل)"
+                required
+                minlength="6">
+
+            <button type="submit" class="btn">
+                إنشاء حساب
+            </button>
+
+        </form>
+
+        <p id="account-status" aria-live="polite"></p>
+
+        <p class="account-switch">
+
+            <span id="switch-text">ألا تملك حساباً؟</span>
+
+            <button type="button" id="switch-account">
+                يسجل
+            </button>
+
+        </p>
+
+    </div>
+
+ </div>
+
+
+
+    <!-- HEADER -->
+    <header>
+
+        <div class="section-container header-container">
+
+            <div class="header-content">
+
+                <h1>
+                    <span>لِنَقُمْ بِـ</span>
+                    <br>
+                    استكشاف
+                    <br>
+                    <span>فريد</span>
+                    <br>
+                    لاجمل القطع
+                </h1>
+
+                <p>
+                  الأناقة تبدأ منكِ
+                </p>
+
+                <div class="header-btns">
+                    <button class="btn"><a href="#products">تسوق الآن</a></button>
+                </div>
+
+            </div>
+
+            <div class="header-image">
+                <img src="imgs/طقم 47.png" alt="Chicora fashion collection">
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- BANNER -->
+    <section class="banner">
+
+        <div class="banner-container">
+
+           
+        </div>
+
+    </section>
+
+
+   
+
+
+
+
+
+
+
+
+
+        <!-- قسم المنتجات -->
+
+        <section class="section-container products-container" id="products">
+
+         <h2 class="section-header">منتجاتنا</h2>
+
+         <p class="products-description">
+           اكتشف أحدث تشكيلاتنا في عالم الأزياء.
+         </p>
+
+    <!-- أزرار التصفية -->
+    <div class="filter-buttons">
+
+        <button class="filter-btn active" data-filter="all">
+            الكل
+        </button>
+
+        <button class="filter-btn" data-filter="outfits">
+            أزياء
+        </button>
+
+        <button class="filter-btn" data-filter="jackets">
+            سترات
+        </button>
+
+        <button class="filter-btn" data-filter="jeans">
+           جينز
+        </button>
+
+        <button class="filter-btn" data-filter="tops">
+            قمصان و تيشرتات
+        </button>
+        <button class="filter-btn" data-filter="pajamas">
+           بيجامات نسائية
+        </button>
+
+    </div>
+
+    <!-- شبكة المنتجات -->
+    <div class="products-grid" id="products-grid">
+        <!-- ستعرض لغة JavaScript المنتجات هنا -->
+    </div>
+
+</section> 
+
+
+
+
+
+<!--نافذة تفاصيل المنتج-->
+<div class="product-modal" id="product-modal">
+
+    <div class="product-modal-content">
+
+        <button class="close-product-modal" id="close-product-modal">
+            <i class="ri-close-line"></i>
+        </button>
+
+        <div id="product-details"></div>
+
+    </div>
+
+</div>
+
+
+    <!-- SALE -->
+    <section class="sale" id="fashion">
+
+        <div class="section-container sale-container">
+
+            <div class="sale-image">
+                <img src="imgs/طقم40.png" alt="Fashion sale collection">
+            </div>
+
+            <div class="sale-content">
+
+                <h2>
+                    <span>تخفيضات</span>
+                    <br>
+                     موعد صرف الرواتب - تبدأ الآن
+                </h2>
+
+                <p>
+                    أنفق 100ش كحد أدنى واحصل على قسيمة خصم بنسبة 12%
+
+                   لعملية الشراء التالية.
+                </p>
+
+                <h4>10 يوليو – يوليو 2027</h4>
+
+                <p>*تُطبق الشروط والأحكام</p>
+
+                <div class="sale-btn">
+                    <button class="btn">Shop Now</button>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- مفضل -->
+    <section class="section-container favourite-container" id="favourite">
+
+        <h2 class="section-header">المفضل لدى صابرينا بيوتي</h2>
+
+        <div class="favourite-grid">
+
+            <!-- FAVOURITE 1 -->
+            <div class="favourite-card">
+
+                <div class="favourite-image">
+                    <img src="imgs/جكت 1.png" alt="Trending fashion">
+                </div>
+
+                <div class="favourite-content">
+
+                    <div>
+                        <h4>رائج على إنستغرام</h4>
+                        <a href="#">استكشف الآن</a>
+                    </div>
+
+                    <span>
+                        <i class="ri-arrow-right-line"></i>
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <!-- FAVOURITE 2 -->
+            <div class="favourite-card">
+
+                <div class="favourite-image">
+                    <img src="imgs/طقم 50.png" alt="Fashion under 40 dollars">
+                </div>
+
+                <div class="favourite-content">
+
+                    <div>
+                        <h4>جميعها أقل من 150ش</h4>
+                        <a href="#">استكشف الآن</a>
+                    </div>
+
+                    <span>
+                        <i class="ri-arrow-right-line"></i>
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- تنزيل التطبيق -->
+    <section class="section-container download-container" id="lifestyle">
+
+        <div class="download-image">
+            <img src="imgs/download2.png" alt="Download Chicora application">
+        </div>
+
+        <div class="download-content">
+
+            <h2 class="section-header">
+                حمِّل التطبيق واحصل على القسيمة!
+            </h2>
+
+            <p>
+                احصل على خصم 30% على أول عملية شراء
+                 باستخدام تطبيقنا الجديد للهاتف المحمول.
+            </p>
+
+            <div class="download-links">
+
+                <a href="#">
+                    <img src="imgs/App .jpg" alt="Download on App Store">
+                </a>
+
+                <a href="#">
+                    <img src="imgs/Google.jpg" alt="Get it on Google Play">
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- عرض ترويجي -->
+    <section class="promo">
+
+        <div class="section-container promo-container">
+
+            <h2 class="section-header">
+                انضم إلى مجتمع التسوق الخاص بنا لتحصل على أفضل العروض
+            </h2>
+
+            <p>
+               أدخل بريدك الإلكتروني أدناه وانضم إلينا
+            </p>
+
+            <form id="newsletter-form">
+
+                <input
+                    type="email"
+                    id="newsletter-email"
+                    placeholder="أضف بريدك الإلكتروني هنا"
+                    required>
+
+                <button type="submit" class="btn">يرسل</button>
+
+            </form>
+
+            <p id="newsletter-status" aria-live="polite"></p>
+
+        </div>
+
+    </section>
+
+
+
+ 
+
+
+
+<!-- قسم التواصل -->
+
+<section class="section-container contact-container" id="contact">
+
+    <h2 class="section-header">اتصل بنا</h2>
+
+    <p class="contact-description">
+        هل لديك سؤال؟ يسعدنا أن نسمع منك.
+    </p>
+
+    <div class="contact-wrapper">
+
+        <!-- معلومات الاتصال -->
+
+        <div class="contact-info">
+
+            <h3>تواصل معنا</h3>
+
+            <p>
+               تواصل معنا لأي استفسارات حول منتجاتنا، 
+               أو طلباتك، أو تشكيلات الأزياء الخاصة بنا.
+            </p>
+
+            <div class="contact-info-item">
+                <i class="ri-mail-line"></i>
+                <span>snsabreen73@gmail.com</span>
+            </div>
+
+            <div class="contact-info-item">
+                <i class="ri-phone-line"></i>
+                <span>+970 599 000 000</span>
+            </div>
+
+            <div class="contact-info-item">
+                <i class="ri-map-pin-line"></i>
+                <span>Palestine</span>
+            </div>
+
+        </div>
+
+
+
+
+        <!-- نموذج الاتصال -->
+
+        <form class="contact-form" id="contact-form">
+
+            <div class="form-group">
+
+                <label for="contact-name">اسمك</label>
+
+                <input
+                    type="text"
+                    id="contact-name"
+                    placeholder="أدخل اسمك"
+                    required
+                    minlength="3">
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="contact-email">بريدك الإلكتروني</label>
+
+                <input
+                    type="email"
+                    id="contact-email"
+                    placeholder="أدخل بريدك الإلكتروني"
+                    required>
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="contact-subject">موضوع</label>
+
+                <input
+                    type="text"
+                    id="contact-subject"
+                    placeholder="أدخل موضوع الرسالة"
+                    required>
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="contact-message">رسالتك</label>
+
+                <textarea
+                    id="contact-message"
+                    rows="5"
+                    placeholder="اكتب رسالتك هنا..."
+                    required
+                    minlength="10"></textarea>
+
+            </div>
+
+
+            <button type="submit" class="btn">
+               إرسال رسالة
+                <i class="ri-send-plane-line"></i>
+            </button>
+
+            <p id="contact-status" class="form-status" aria-live="polite"></p>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="section-container footer-container">
+
+            <!-- نبذة في التذييل-->
+            <div class="footer-col">
+
+                <div class="footer-logo">
+                    <a href="#">CHICORA</a>
+                </div>
+
+                <p>
+                    أكمل إطلالتك بملابس رائعة من عندنا.
+                </p>
+
+                <ul class="footer-socials">
+
+                    <li>
+                        <a href="#">
+                            <i class="ri-facebook-circle-fill"></i>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#">
+                            <i class="ri-instagram-line"></i>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#">
+                            <i class="ri-twitter-fill"></i>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#">
+                            <i class="ri-linkedin-box-fill"></i>
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <!-- شركة -->
+            <div class="footer-col">
+
+                <h4>شركة</h4>
+
+                <ul class="footer-links">
+                    <li><a href="#">عن</a></li>
+                    <li><a href="#">اتصل بنا</a></li>
+                    <li><a href="#">يدعم</a></li>
+                    <li><a href="#">الوظائف</a></li>
+                </ul>
+
+            </div>
+
+
+            <!-- روابط سريعة -->
+            <div class="footer-col">
+
+                <h4>روابط سريعة</h4>
+
+                <ul class="footer-links">
+                    <li><a href="#">موقع المتجر</a></li>
+                    <li><a href="#">تتبع الطلب</a></li>
+                    <li><a href="#">دليل المقاسات</a></li>
+                    <li><a href="#">الأسئلة الشائعة</a></li>
+                </ul>
+
+            </div>
+
+
+            <!-- قانوني -->
+            <div class="footer-col">
+
+                <h4>قانوني</h4>
+
+                <ul class="footer-links">
+                    <li><a href="#">الشروط والأحكام</a></li>
+                    <li><a href="#">سياسة الخصوصية</a></li>
+                </ul>
+
+            </div>
+
+        </div>
+
+
+        <!-- COPYRIGHT -->
+        <div class="footer-bor">
+             ٢٠٢٦ &copy;   صابرينا بيوتي جميع الحقوق محفوظة. | الأناقة تبدأ منكِ 
+              
+        </div>
+
+    </footer>
+
+
+
+    
+        
+
+    <!-- SCROLL REVEAL LIBRARY -->
+    <script src="https://unpkg.com/scrollreveal"></script>
+
+    <!-- JAVASCRIPT FILE -->
+    <script src="script.js"></script>
+
+</body>
+</html>
